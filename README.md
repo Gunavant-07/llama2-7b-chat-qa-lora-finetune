@@ -12,7 +12,7 @@ The fine-tuned model has been pushed to the Hugging Face Hub for public use.
 - **Fine-tuning Method:** LoRA / PEFT
 - **Dataset Source:** Hugging Face Hub — [mlabonne/guanaco-llama2-1k](https://huggingface.co/datasets/mlabonne/guanaco-llama2-1k)
 - **Task:** Question Answering / Instruction Following
-- **Output:** Fine-tuned model hosted on Hugging Face — [your-hf-username/model-name]
+- **Output:** Fine-tuned model hosted on Hugging Face — https://huggingface.co/Gunavant07/Llama-2-7b-chat-finetune-1
 
 📊 Dataset
 Source: Hugging Face Hub — mlabonne/guanaco-llama2-1k
